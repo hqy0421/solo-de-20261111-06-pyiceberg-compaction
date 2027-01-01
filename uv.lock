@@ -3385,14 +3385,14 @@ wheels = [
 
 [[package]]
 name = "mypy-boto3-dynamodb"
-version = "1.43.116"
+version = "1.45.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "typing-extensions", marker = "python_full_version < '3.12'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/50/a7/f68dd94c543055ca8e4bc24953b781da895c5423ba197bc881ce6b6250fb/mypy_boto3_dynamodb-1.43.116.tar.gz", hash = "sha256:43b158cdb563004bb0b6e63af790557755bb53c96e9eabbfdb97c2b0e5bcadca", size = 50666, upload-time = "2026-10-20T21:59:46.411Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/71/fb/3b655a4eba3697abe0d0a98d02bcf6eb8af80feb3323c26a8a0392fc0a0e/mypy_boto3_dynamodb-1.45.0.tar.gz", hash = "sha256:f6be11f73d254d936230484540f9d1cdc309167a19f4300addd8e76c28c5b80a", size = 52978, upload-time = "2026-12-14T22:03:39.24Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/79/08/79edd621298ff0c7e4ea066bd0be525c96d8a4168246651817f15272ae63/mypy_boto3_dynamodb-1.43.116-py3-none-any.whl", hash = "sha256:fa594df0da61fadd73113b819094d65fb68c751e3edfac5c7e61a14b7e907fab", size = 60913, upload-time = "2026-10-20T21:59:43.677Z" },
+    { url = "https://files.pythonhosted.org/packages/52/83/d25c4580249df47394a39a24ee7497b9741cdaf1f56e6e54fa62c19b9970/mypy_boto3_dynamodb-1.45.0-py3-none-any.whl", hash = "sha256:1cf3678b30af969f1feeafbea6496f382bc28e861459435f28a33e056a469644", size = 63748, upload-time = "2026-12-14T22:03:37.374Z" },
 ]
 
 [[package]]
